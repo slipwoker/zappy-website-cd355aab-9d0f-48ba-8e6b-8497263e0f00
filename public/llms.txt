@@ -1,0 +1,53 @@
+# דרור ברק - אסטרטגיה, ליווי ופיתוח עסקי — Generative Engine Optimization Map
+
+> A שיווק מכללות business.
+
+---
+
+## Pages
+
+### Home
+https://-cd355aab.zappy5.app
+
+### About
+https://-cd355aab.zappy5.app/about
+
+### Services
+https://-cd355aab.zappy5.app/services
+
+### Contact
+https://-cd355aab.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-cd355aab.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-cd355aab.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-cd355aab.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About דרור ברק - אסטרטגיה, ליווי ופיתוח עסקי
+דרור ברק - אסטרטגיה, ליווי ופיתוח עסקי is a business in the שיווק מכללות industry.
+
+## Target Audience
+מכללות
+
+## Industry
+שיווק מכללות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-cd355aab.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-cd355aab.zappy5.app/robots.txt
